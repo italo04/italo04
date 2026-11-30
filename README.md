@@ -6,7 +6,7 @@
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=780&lines=Computer+Engineering+Student+%40+PUCP+(9th+Term);Cloud+%26+DevSecOps+Engineer+(AWS+%2F+Azure);High-Concurrency+Backend+Developer+(Python+%2F+FastAPI);Active+Researcher+%40+IEEE+PUCP+%E2%80%A2+EQUIPU+Network" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=780&lines=Computer+Engineering+Student+%40+PUCP+(9th+Term);Cloud+%26+DevSecOps+Engineer+(AWS+%2F+Azure);High-Concurrency+Backend+Developer+(Python+%2F+FastAPI);Deep+Learning+Poster+%40+WAIMLAp+2026+%E2%80%A2+IEEE+PUCP" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -36,11 +36,11 @@
 └──$ cat about_me.txt
 ```
 
-I am a **9th-cycle Computer Engineering student** at **Pontificia Universidad Católica del Perú (PUCP)**, specializing in **Cybersecurity**, **Cloud Infrastructure (AWS / Azure)**, **DevSecOps**, and **High-Concurrency Backend Engineering**. My engineering approach balances strong theoretical foundations in distributed systems and cryptography with practical automation and defensible, secure-by-design implementations.
+I am a **9th-cycle Computer Engineering student (top third of my class)** at **Pontificia Universidad Católica del Perú (PUCP)**, specializing in **Cybersecurity**, **Cloud Infrastructure (AWS / Azure)**, **DevSecOps**, and **High-Concurrency Backend Engineering**. My engineering approach balances strong theoretical foundations in distributed systems and cryptography with practical automation and defensible, secure-by-design implementations.
 
 - 🛡️ **Cybersecurity & Infrastructure:** Specialized in Linux hardening (CIS Benchmarks, iptables), network defense (TCP/IP analysis, Wireshark), least-privilege identity access management (IAM), and DevSecOps Shift-Left security gates (SAST/SCA).
 - ⚡ **Backend & Distributed Systems:** Experienced in developing resilient, high-concurrency microservices and transactional APIs with **Python (FastAPI)**, **PostgreSQL**, Docker, and event-driven architectures under PACELC consistency tradeoffs.
-- 🔬 **Research & Innovation:** Active student researcher within the **IEEE Student Branch (Research Area)** and co-developer in the **EQUIPU Innovation & Entrepreneurship Network**, validating functional software MVPs with real users.
+- 🔬 **Research & Innovation:** Active student researcher within the **IEEE Student Branch (Research Area)** and UI design collaborator in the **EQUIPU Entrepreneurship Network** (LegalTech project *TuDerecho*). Co-author of a Deep Learning poster (DINOv2 + LoRA) presented at **WAIMLAp 2026**.
 - 🎯 **Open To:** Pre-professional internships under the PUCP agreement (30h/week) in **Cloud Security**, **DevSecOps**, **Backend Engineering**, or **IT Operations / Infrastructure**.
 
 ---
@@ -114,7 +114,7 @@ An asynchronous, high-concurrency payment and ledger transaction engine engineer
 | Attribute | Specification |
 | :--- | :--- |
 | **Stack** | Python 3.11, FastAPI, PostgreSQL, SQLAlchemy 2.0 (Async), Docker, Pytest |
-| **Scale** | Multi-threaded concurrent transfer stress-testing with 100% data integrity |
+| **Scale** | Concurrency test suite firing 20 simultaneous transfers (asyncio) with 0 balance drift |
 | **Performance** | Sub-millisecond indexed statement lookups via composite B-Tree indexes `(account_id, created_at DESC)` |
 | **Security** | Strict UUIDv4 idempotency keys, payload hash caching, and pessimistic record-level locking (`SELECT ... FOR UPDATE`) |
 | **Impact** | Prevents concurrent overdrafts and maintains continuous mathematical balancing across ledger accounts |
@@ -136,7 +136,7 @@ Production-ready AWS infrastructure provisioned via Terraform following the AWS 
 | **Stack** | Terraform, AWS (VPC, Subnets, IAM, EC2, CloudWatch), Ubuntu Linux, Bash, Python |
 | **Scale** | Multi-tier VPC architecture with segregated public, private, and database subnets |
 | **Performance** | Automated threat mitigation detecting and neutralizing brute-force SSH attacks in < 15 seconds |
-| **Security** | Zero-trust IAM policies without wildcards, root SSH disabled, and automated `iptables` drop rules |
+| **Security** | No wildcards in application `Allow` IAM policies, root SSH disabled, and automated `iptables` drop rules |
 | **Impact** | Reduces attack surface exposure by 80% while centralizing VPC Flow Logs into CloudWatch |
 | **Repository** | [github.com/italo04/secure-cloud-infra](https://github.com/italo04/secure-cloud-infra) |
 
@@ -146,21 +146,17 @@ Production-ready AWS infrastructure provisioned via Terraform following the AWS 
 <br/>
 
 <details>
-<summary><b>3. LayerForge Microservices — Resilient Distributed Architecture</b></summary>
+<summary><b>3. PaqRap — Urban Logistics Planning Platform (team of 4)</b></summary>
 <br/>
 
-A distributed enterprise microservices architecture designed on the Spring Cloud ecosystem, incorporating dynamic service discovery, centralized routing, and container orchestration.
+University team project (PUCP, Software Engineering) that plans and simulates delivery routes (VRPTW) on a 70×50 km urban grid with real sales data. Routing algorithms (ACO, reactive Tabu Search) were built by teammates; **my contribution** covered the front-end visualization, incident flows, concurrency and deployment.
 
 | Attribute | Specification |
 | :--- | :--- |
-| **Stack** | Java 17, Spring Boot 3, Spring Cloud Gateway, Netflix Eureka Registry, Docker Compose |
-| **Scale** | Horizontally scalable independent microservice instances |
-| **Performance** | Non-blocking reactive routing with client-side load balancing |
-| **Security** | Centralized API gateway perimeter filtering and container isolation |
-| **Impact** | Eliminates monolithic service coupling while providing dynamic cluster health tracking |
-| **Repository** | [github.com/italo04/layerforge-microservices](https://github.com/italo04/layerforge-microservices) |
-
-*Core Architecture:* Features dynamic heartbeats, reactive reverse-proxy dispatching, and reproducible local staging with multi-container orchestration.
+| **Stack** | Java 21, Spring Boot 3.5, React 19, Vite, Docker, Nginx, AWS |
+| **My part** | React route/map visualizer, vehicle breakdown & roadblock flows, multi-user concurrency, Docker/Nginx/AWS deployment (40 of 155 commits) |
+| **Quality** | 275 JUnit tests (back end) + 156 front-end tests |
+| **Repository** | [github.com/italo04/paqrap-urban-logistics-platform](https://github.com/italo04/paqrap-urban-logistics-platform) |
 </details>
 
 <br/>
@@ -198,7 +194,7 @@ An industrial-grade continuous integration and continuous deployment pipeline en
 | **Performance** | Multi-stage Docker build pipeline reducing final image footprint and attack surface |
 | **Security** | Hardened container runtime (`non-root` user UID 10001), SAST auditing, and zero credential leakage |
 | **Impact** | Automatically halts builds containing CRITICAL vulnerabilities or unencrypted secrets |
-| **Repository** | [github.com/italo04](https://github.com/italo04) |
+| **Repository** | [github.com/italo04/devsecops-pipeline](https://github.com/italo04/devsecops-pipeline) |
 
 *Core Architecture:* Modular pipeline exporting SARIF vulnerability reports to GitHub Security dashboards and enforcing pre-commit hooks for local developer hygiene.
 </details>
@@ -206,21 +202,33 @@ An industrial-grade continuous integration and continuous deployment pipeline en
 <br/>
 
 <details>
-<summary><b>6. Proyecto "Mi Derecho" — CivicTech / LegalTech Innovation (EQUIPU PUCP)</b></summary>
+<summary><b>6. Customer Churn & Segmentation Platform — Data Analytics / BI</b></summary>
 <br/>
 
-A technology-driven civic initiative developed under the EQUIPU Innovation and Entrepreneurship Network to democratize citizens' access to public rights and legal orientation.
+End-to-end analytics pipeline for a synthetic financial customer base: ETL, relational model, churn modeling and Power BI-ready DAX measures, orchestrated by a single validated runner.
 
 | Attribute | Specification |
 | :--- | :--- |
-| **Stack** | Python, Modular Web Architecture, REST APIs, Git, Figma (UX Prototyping) |
-| **Scale** | Multi-user access validation in active incubator staging |
-| **Performance** | High-accessibility lightweight web workflows designed for low-bandwidth devices |
-| **Security** | Anonymized user queries, role-based data isolation, and secure input sanitization |
-| **Impact** | Translates complex legal and administrative procedures into actionable citizen workflows |
-| **Repository** | EQUIPU PUCP Incubator Project (Active Staging & User Validation) |
+| **Stack** | Python (Pandas, scikit-learn), SQL, Power BI (DAX) |
+| **Scale** | 3,000 customers and 62,132 transactions |
+| **Automation** | `run_project.py` runs and validates 5 pipeline stages, stopping on failure |
+| **Repository** | [github.com/italo04/plataforma-churn-segmentacion-financiera](https://github.com/italo04/plataforma-churn-segmentacion-financiera) |
+</details>
 
-*Core Architecture:* Human-centered engineering translating qualitative citizen needs into structured functional software specifications and rapid MVP prototyping.
+<br/>
+
+<details>
+<summary><b>7. DINOv2 + LoRA on EuroSAT — Deep Learning Research</b></summary>
+<br/>
+
+Course research project (1INF52 Deep Learning, PUCP) asking whether LoRA adapters improve land-cover classification on unseen geographic regions versus a frozen DINOv2 backbone. Presented as a poster at WAIMLAp 2026.
+
+| Attribute | Specification |
+| :--- | :--- |
+| **Stack** | PyTorch, DINOv2 ViT, LoRA (PEFT), Google Colab (Tesla T4) |
+| **Method** | Model teardown (params, FLOPs, latency, attention), LoRA r=8 on Q/V vs linear probing, geographic stress test |
+| **Quality** | 39 automated tests |
+| **Repository** | [github.com/italo04/dinov2-eurosat-lora](https://github.com/italo04/dinov2-eurosat-lora) |
 </details>
 
 ---
@@ -228,34 +236,37 @@ A technology-driven civic initiative developed under the EQUIPU Innovation and E
 <!-- 6. EXPERIENCE SECTION -->
 ## 💼 Experience & Leadership
 
-### 🔹 Coordinador Técnico y de Logística
-**Capítulo Estudiantil de Ciberseguridad y Redes — PUCP**  
-*Abr 2024 – Dic 2025 | Lima, Perú*  
-- Led a team of 8 engineering students in organizing and executing technical workshops on Linux administration, network diagnostics, and cybersecurity fundamentals.
-- Delivered 4 major academic events and a capture-the-flag (CTF) competition, reaching over 180 attendees with a **96% positive satisfaction rating**.
-- Provided technical guidance and hands-on lab support to junior engineering students, resolving environment, virtualization, and coding issues.
+### 🔹 Lifeguard (Work & Travel USA)
+**Kalahari Resorts & Conventions — Wisconsin Dells, WI, USA**  
+*Dec 2025 – Mar 2026*  
+- Worked 100% in English (C1) in a high-traffic resort, applying safety protocols and incident response under pressure.
 
-`Linux` `Networking` `TCP/IP` `Cybersecurity` `Team Leadership` `Scrum`
+`English C1` `Incident Response` `Teamwork`
 
-### 🔹 Investigador Estudiantil (Área de Investigación)
-**Rama Estudiantil IEEE PUCP**  
-*Mar 2025 – Actualidad | Lima, Perú*  
-- Actively participate in formative research initiatives, analyzing state-of-the-art technological trends in cloud systems and engineering architectures.
-- Collaborate with multidisciplinary engineering members to review technical papers and promote scientific dissemination within the student community.
+### 🔹 UI Design Collaborator (Incubation)
+**EQUIPU Entrepreneurship Network (PUCP) — Project "TuDerecho"**  
+*Jan 2026 – Present | Lima, Peru*  
+- Design and refine screens for the web prototype of a LegalTech platform, taking part in multidisciplinary review sessions on user flows.
 
-`IEEE` `Technical Research` `Distributed Systems` `Academic Dissemination`
+`UI Design` `Prototyping` `LegalTech`
 
-### 🔹 Co-desarrollador e Ingeniero de Requerimientos
-**Red de Emprendimiento e Innovación EQUIPU — Proyecto "Mi Derecho"**  
-*Oct 2025 – Actualidad | Lima, Perú*  
-- Design functional software specifications and architecture prototypes for the "Mi Derecho" civic-tech platform under incubator mentoring.
-- Translate user discovery interviews and citizen legal workflows into concrete software requirements, data schemas, and sprint backlogs.
+### 🔹 Student Member — Research & Development
+**IEEE Student Branch PUCP & DSC PUCP**  
+*Jan 2026 – Present | Lima, Peru*  
+- Co-author of a Deep Learning poster (DINOv2/LoRA) presented at WAIMLAp 2026; cloud literature reviews at IEEE; hackathon support at DSC PUCP.
 
-`Product Engineering` `Requirements Analysis` `Agile Prototyping` `LegalTech`
+`IEEE` `Deep Learning` `Technical Research`
 
-### 🔹 Investigador de Arquitectura y Seguridad (PFC 1)
+### 🔹 Delegate & Project Lead
+**Semana de Ingeniería (SDI) — Computer Engineering, PUCP**  
+*2025 – 2026 | Lima, Peru*  
+- Coordinated 25+ students: schedules, costume budget, institutional permits and logistics.
+
+`Leadership` `Budget Management`
+
+### 🔹 Capstone Thesis (PFC 1) — Architecture & Security
 **Pontificia Universidad Católica del Perú (PUCP)**  
-*Mar 2026 – Actualidad | Lima, Perú*  
+*Mar 2026 – Present | Lima, Peru*  
 - Designing the secure cloud-native architecture for offline IoT financial transactions, modeling cryptographic protocols (ECDSA, AES) and PACELC trade-offs.
 - Sustaining academic deliverables and simulation prototypes using simulated ESP32 hardware and Microsoft Azure serverless services.
 
@@ -270,10 +281,10 @@ A technology-driven civic initiative developed under the EQUIPU Innovation and E
 
 | Recognition | Description & Measurable Impact |
 | :--- | :--- |
-| **Dirección Técnica & Impacto Comunitario** | Successfully coordinated 4 technical workshops for **180+ attendees with a 96% positive rating** at PUCP. |
-| **Membresía en Investigación IEEE** | Active student researcher in the **IEEE Student Branch PUCP**, contributing to analytical engineering reviews. |
-| **Incubación en EQUIPU Network** | Selected into the multi-university incubator **EQUIPU** with the CivicTech project *"Mi Derecho"*. |
-| **Excelencia Académica PUCP** | Reached the **9th term of Computer Engineering** at the top-ranked Peruvian engineering institution. |
+| **Tercio Superior PUCP** | Top third of the Computer Engineering class, currently in the **9th term**. |
+| **Poster at WAIMLAp 2026** | Co-author of *DINOv2 + LoRA for land-cover classification (EuroSAT)*. |
+| **IEEE Student Branch PUCP** | Student member contributing to cloud and Deep Learning literature reviews. |
+| **EQUIPU Incubation** | UI design collaborator on the LegalTech project *"TuDerecho"*. |
 
 </div>
 
@@ -286,7 +297,6 @@ A technology-driven civic initiative developed under the EQUIPU Innovation and E
 
 | Provider | Certification / Credential | Status / Badge |
 | :---: | :--- | :---: |
-| **ScrumStudy** | Scrum Fundamentals Certified (SFC™) | ![SFC](https://img.shields.io/badge/Certified-SFC-4c1d95?style=flat-square&logo=scrumalliance&logoColor=white) |
 | **Cisco NetAcad** | Fundamentos de Redes y Ciberseguridad | ![Cisco](https://img.shields.io/badge/Cisco-Networking%20%26%20Security-1ba0d7?style=flat-square&logo=cisco&logoColor=white) |
 | **TryHackMe** | Pre-Security & Web Fundamentals Learning Paths | ![TryHackMe](https://img.shields.io/badge/TryHackMe-Pre--Security-a10000?style=flat-square&logo=tryhackme&logoColor=white) |
 | **AWS** | AWS Certified Cloud Practitioner | ![AWS](https://img.shields.io/badge/AWS-In%20Preparation-232f3e?style=flat-square&logo=amazon-aws&logoColor=white) |
