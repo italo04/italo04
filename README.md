@@ -36,7 +36,7 @@
 └──$ cat about_me.txt
 ```
 
-I am a **9th-cycle Computer Engineering student (top third of my class)** at **Pontificia Universidad Católica del Perú (PUCP)**, specializing in **Cybersecurity**, **Cloud Infrastructure (AWS / Azure)**, **DevSecOps**, and **High-Concurrency Backend Engineering**. My engineering approach balances strong theoretical foundations in distributed systems and cryptography with practical automation and defensible, secure-by-design implementations.
+I am a **9th-cycle Computer Engineering student** at **Pontificia Universidad Católica del Perú (PUCP)**, specializing in **Cybersecurity**, **Cloud Infrastructure (AWS / Azure)**, **DevSecOps**, and **High-Concurrency Backend Engineering**. My engineering approach balances strong theoretical foundations in distributed systems and cryptography with practical automation and defensible, secure-by-design implementations.
 
 - 🛡️ **Cybersecurity & Infrastructure:** Specialized in Linux hardening (CIS Benchmarks, iptables), network defense (TCP/IP analysis, Wireshark), least-privilege identity access management (IAM), and DevSecOps Shift-Left security gates (SAST/SCA).
 - ⚡ **Backend & Distributed Systems:** Experienced in developing resilient, high-concurrency microservices and transactional APIs with **Python (FastAPI)**, **PostgreSQL**, Docker, and event-driven architectures under PACELC consistency tradeoffs.
@@ -281,7 +281,6 @@ Course research project (1INF52 Deep Learning, PUCP) asking whether LoRA adapter
 
 | Recognition | Description & Measurable Impact |
 | :--- | :--- |
-| **Tercio Superior PUCP** | Top third of the Computer Engineering class, currently in the **9th term**. |
 | **Poster at WAIMLAp 2026** | Co-author of *DINOv2 + LoRA for land-cover classification (EuroSAT)*. |
 | **IEEE Student Branch PUCP** | Student member contributing to cloud and Deep Learning literature reviews. |
 | **EQUIPU Incubation** | UI design collaborator on the LegalTech project *"TuDerecho"*. |
