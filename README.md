@@ -322,39 +322,6 @@ Course research project (1INF52 Deep Learning, PUCP) asking whether LoRA adapter
 
 ---
 
-<!-- 11. GITHUB TROPHIES SECTION -->
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=italo04&theme=radical&no-frame=true&column=4&margin_w=15" alt="GitHub Trophies" />
-
-</div>
-
----
-
-<!-- 12. CONTRIBUTION ACTIVITY SECTION -->
-## 📊 Activity Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=italo04&theme=react-dark&bg_color=0d1117&color=a855f7&line=00f2fe&point=ffffff&hide_border=true" width="100%" alt="Contribution Activity Graph" />
-
-</div>
-
----
-
-<!-- 13. CONTRIBUTION SNAKE SECTION -->
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/italo04/italo04/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
-
-</div>
-
----
-
 <!-- 14. CURRENT FOCUS SECTION -->
 ## 🎯 Current Engineering Focus
 
