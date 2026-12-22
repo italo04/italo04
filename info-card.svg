@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="414" viewBox="0 0 490 414" role="img" aria-label="Italo Ramos: Computer Engineering student at PUCP, 9th term, seeking a pre-professional internship in data, backend and cloud">
+  <style>
+    text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:12px}
+    .k{fill:#a855f7;font-weight:700}
+    .sep{fill:#7d8590}
+    .v{fill:#c9d1d9}
+    .hl{fill:#e6edf3}
+    .ttl{fill:#c9d1d9}
+    .user{fill:#00f2fe;font-weight:700;font-size:13px}
+    .at{fill:#c9d1d9;font-size:13px}
+    .host{fill:#a855f7;font-weight:700;font-size:13px}
+    .rule{fill:#30363d}
+    .ln,.blk{animation:type .38s ease-out both}
+    @keyframes type{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion:reduce){.ln,.blk{animation:none}}
+  </style>
+  <rect x="0.5" y="0.5" width="489" height="413" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <circle cx="20" cy="18" r="5" fill="#ff5f56"/><circle cx="37" cy="18" r="5" fill="#ffbd2e"/><circle cx="54" cy="18" r="5" fill="#27c93f"/>
+  <text class="ttl" x="245.0" y="22" text-anchor="middle">italo@pucp: ~ $ neofetch</text>
+  <line x1="0" y1="36" x2="490" y2="36" stroke="#30363d"/>
+  <text x="20" y="56"><tspan class="user">italo</tspan><tspan class="at">@</tspan><tspan class="host">pucp</tspan><tspan class="rule" x="120">────────────────────────────────────</tspan></text>
+  <text class="ln" y="74.0" style="animation-delay:0.35s"><tspan class="k" x="20">Study</tspan><tspan class="sep">:</tspan><tspan class="v" x="118">Computer Engineering @ PUCP · 9th term</tspan></text><text class="ln" y="94.5" style="animation-delay:0.46s"><tspan class="k" x="20">Seeking</tspan><tspan class="sep">:</tspan><tspan class="v" x="118">Pre-professional internship · 30 h/week</tspan></text><text class="ln" y="115.0" style="animation-delay:0.57s"><tspan class="k" x="20">Focus</tspan><tspan class="sep">:</tspan><tspan class="v" x="118">Data &amp; BI · Backend · Cloud / DevSecOps</tspan></text><text class="ln" y="135.5" style="animation-delay:0.68s"><tspan class="k" x="20">Thesis</tspan><tspan class="sep">:</tspan><tspan class="v" x="118">Offline IoT payments on Azure</tspan></text><text class="ln" y="156.0" style="animation-delay:0.79s"><tspan class="v" x="118">IoT Hub · Functions · Cosmos DB · MQTT/TLS</tspan></text><text class="ln" y="176.5" style="animation-delay:0.90s"><tspan class="k" x="20">Stack</tspan><tspan class="sep">:</tspan><tspan class="v" x="118">Python · FastAPI · PostgreSQL · SQL · Docker</tspan></text><text class="ln" y="197.0" style="animation-delay:1.01s"><tspan class="v" x="118">Power BI · PyTorch · React · GitHub Actions</tspan></text><text class="ln" y="217.5" style="animation-delay:1.12s"><tspan class="k" x="20">Prev</tspan><tspan class="sep">:</tspan><tspan class="v" x="118">Lifeguard @ Kalahari Resorts (Work &amp; Travel)</tspan></text><text class="ln" y="238.0" style="animation-delay:1.23s"><tspan class="k" x="20">Langs</tspan><tspan class="sep">:</tspan><tspan class="v" x="118">Spanish (native) · English (C1)</tspan></text><text class="ln" y="267.7" style="animation-delay:1.45s"><tspan class="k" x="20">Highlights</tspan></text><text class="ln" y="288.2" style="animation-delay:1.56s"><tspan class="v hl" x="118">▸ DevSecOps CI: 7 security gates, 97% coverage</tspan></text><text class="ln" y="308.7" style="animation-delay:1.67s"><tspan class="v hl" x="118">▸ Co-author, DINOv2 + LoRA poster @ WAIMLAp 2026</tspan></text><text class="ln" y="329.2" style="animation-delay:1.78s"><tspan class="v hl" x="118">▸ Fintech API: 20 concurrent transfers, 0 imbalances</tspan></text><text class="ln" y="349.7" style="animation-delay:1.89s"><tspan class="v hl" x="118">▸ PaqRap (team of 4): React map + Docker/AWS</tspan></text><text class="ln" y="370.2" style="animation-delay:2.00s"><tspan class="k" x="20">Community</tspan><tspan class="sep">:</tspan><tspan class="v" x="118">IEEE PUCP · DSC PUCP · EQUIPU</tspan></text>
+  <g class="blk" style="animation-delay:2.11s"><rect x="20" y="386.7" width="22" height="12" rx="2" fill="#1e1b4b"/><rect x="46" y="386.7" width="22" height="12" rx="2" fill="#ff5f56"/><rect x="72" y="386.7" width="22" height="12" rx="2" fill="#27c93f"/><rect x="98" y="386.7" width="22" height="12" rx="2" fill="#ffbd2e"/><rect x="124" y="386.7" width="22" height="12" rx="2" fill="#6366f1"/><rect x="150" y="386.7" width="22" height="12" rx="2" fill="#a855f7"/><rect x="176" y="386.7" width="22" height="12" rx="2" fill="#00f2fe"/><rect x="202" y="386.7" width="22" height="12" rx="2" fill="#c9d1d9"/></g>
+</svg>
