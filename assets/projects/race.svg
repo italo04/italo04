@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="280" viewBox="0 0 860 280" role="img" aria-label="Twenty simultaneous requests try to withdraw the same 100 dollars from wallet A. One is accepted, nineteen are rejected with HTTP 422, and the balance ends at zero.">
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;font-size:14px;fill:#e6edf3}
+    .m{fill:#9aa5b1;font-size:13px}
+    .c{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:13px}
+    .b{font-weight:600}
+    @keyframes d6{0%,5%{transform:translate(-610px,39px);fill:#22d3ee}15%,24.0%{transform:translate(-360px,71px);fill:#22d3ee}25.0%{fill:#3fb950}29.0%,100%{transform:none;fill:#3fb950}}.d6{animation:d6 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d0{0%,5%{transform:translate(-560px,-112px);fill:#22d3ee}15%,25.9%{transform:translate(-273px,-48px);fill:#22d3ee}26.9%{fill:#ff6b61}30.9%,100%{transform:none;fill:#ff6b61}}.d0{animation:d0 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d1{0%,5%{transform:translate(-555px,-112px);fill:#22d3ee}15%,27.8%{transform:translate(-309px,-48px);fill:#22d3ee}28.8%{fill:#ff6b61}32.8%,100%{transform:none;fill:#ff6b61}}.d1{animation:d1 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d2{0%,5%{transform:translate(-550px,-112px);fill:#22d3ee}15%,29.7%{transform:translate(-345px,-48px);fill:#22d3ee}30.7%{fill:#ff6b61}34.7%,100%{transform:none;fill:#ff6b61}}.d2{animation:d2 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d3{0%,5%{transform:translate(-545px,-112px);fill:#22d3ee}15%,31.6%{transform:translate(-381px,-48px);fill:#22d3ee}32.6%{fill:#ff6b61}36.6%,100%{transform:none;fill:#ff6b61}}.d3{animation:d3 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d4{0%,5%{transform:translate(-644px,-80px);fill:#22d3ee}15%,33.5%{transform:translate(-417px,-48px);fill:#22d3ee}34.5%{fill:#ff6b61}38.5%,100%{transform:none;fill:#ff6b61}}.d4{animation:d4 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d5{0%,5%{transform:translate(-639px,-80px);fill:#22d3ee}15%,35.4%{transform:translate(-453px,-48px);fill:#22d3ee}36.4%{fill:#ff6b61}40.4%,100%{transform:none;fill:#ff6b61}}.d5{animation:d5 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d7{0%,5%{transform:translate(-608px,-80px);fill:#22d3ee}15%,37.3%{transform:translate(-489px,-48px);fill:#22d3ee}38.3%{fill:#ff6b61}42.3%,100%{transform:none;fill:#ff6b61}}.d7{animation:d7 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d8{0%,5%{transform:translate(-707px,-48px);fill:#22d3ee}15%,39.2%{transform:translate(-525px,-48px);fill:#22d3ee}40.2%{fill:#ff6b61}44.2%,100%{transform:none;fill:#ff6b61}}.d8{animation:d8 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d9{0%,5%{transform:translate(-702px,-48px);fill:#22d3ee}15%,41.1%{transform:translate(-561px,-48px);fill:#22d3ee}42.1%{fill:#ff6b61}46.1%,100%{transform:none;fill:#ff6b61}}.d9{animation:d9 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d10{0%,5%{transform:translate(-697px,-48px);fill:#22d3ee}15%,43.0%{transform:translate(-597px,-48px);fill:#22d3ee}44.0%{fill:#ff6b61}48.0%,100%{transform:none;fill:#ff6b61}}.d10{animation:d10 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d11{0%,5%{transform:translate(-482px,-69px);fill:#22d3ee}15%,44.9%{transform:translate(-423px,-69px);fill:#22d3ee}45.9%{fill:#ff6b61}49.9%,100%{transform:none;fill:#ff6b61}}.d11{animation:d11 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d12{0%,5%{transform:translate(-581px,-37px);fill:#22d3ee}15%,46.8%{transform:translate(-459px,-69px);fill:#22d3ee}47.8%{fill:#ff6b61}51.8%,100%{transform:none;fill:#ff6b61}}.d12{animation:d12 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d13{0%,5%{transform:translate(-576px,-37px);fill:#22d3ee}15%,48.7%{transform:translate(-495px,-69px);fill:#22d3ee}49.7%{fill:#ff6b61}53.7%,100%{transform:none;fill:#ff6b61}}.d13{animation:d13 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d14{0%,5%{transform:translate(-571px,-37px);fill:#22d3ee}15%,50.6%{transform:translate(-531px,-69px);fill:#22d3ee}51.6%{fill:#ff6b61}55.6%,100%{transform:none;fill:#ff6b61}}.d14{animation:d14 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d15{0%,5%{transform:translate(-566px,-37px);fill:#22d3ee}15%,52.5%{transform:translate(-567px,-69px);fill:#22d3ee}53.5%{fill:#ff6b61}57.5%,100%{transform:none;fill:#ff6b61}}.d15{animation:d15 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d16{0%,5%{transform:translate(-665px,-5px);fill:#22d3ee}15%,54.4%{transform:translate(-603px,-69px);fill:#22d3ee}55.4%{fill:#ff6b61}59.4%,100%{transform:none;fill:#ff6b61}}.d16{animation:d16 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d17{0%,5%{transform:translate(-660px,-5px);fill:#22d3ee}15%,56.3%{transform:translate(-639px,-69px);fill:#22d3ee}57.3%{fill:#ff6b61}61.3%,100%{transform:none;fill:#ff6b61}}.d17{animation:d17 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d18{0%,5%{transform:translate(-655px,-5px);fill:#22d3ee}15%,58.2%{transform:translate(-675px,-69px);fill:#22d3ee}59.2%{fill:#ff6b61}63.2%,100%{transform:none;fill:#ff6b61}}.d18{animation:d18 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes d19{0%,5%{transform:translate(-650px,-5px);fill:#22d3ee}15%,60.1%{transform:translate(-711px,-69px);fill:#22d3ee}61.1%{fill:#ff6b61}65.1%,100%{transform:none;fill:#ff6b61}}.d19{animation:d19 11.0s cubic-bezier(.5,0,.2,1) infinite}
+    @keyframes full{0%,25%{opacity:1}27%,100%{opacity:0}}@keyframes empty{0%,25%{opacity:0}27%,100%{opacity:1}}@keyframes all{0%{opacity:0}3%,97%{opacity:1}100%{opacity:0}}.full{opacity:0;animation:full 11.0s infinite}.empty{animation:empty 11.0s infinite}.all{animation:all 11.0s infinite}@media (prefers-reduced-motion:reduce){circle,.full,.empty,.all{animation:none!important}}
+  </style>
+  <rect x="0.5" y="0.5" width="859" height="279" rx="10" fill="#0d1117" stroke="#30363d"/>
+  
+  <text class="b" x="28" y="38">20 requests at once</text>
+  <text class="m" x="28" y="58">each one asks for the full $100</text>
+  <text class="b" x="372" y="38">Wallet A</text>
+  <text class="m" x="372" y="58">one request at a time</text>
+  <text class="b" x="590" y="38">Wallet B</text>
+  <rect x="372" y="84" width="150" height="168" rx="8" fill="#161b22" stroke="#a855f7" stroke-width="1.5"/>
+  <text class="m" x="447" y="142" text-anchor="middle">balance</text>
+  <g style="font-weight:600"><text class="full" x="447" y="178" text-anchor="middle" style="font-size:28px">$100</text>
+  <text class="empty" x="447" y="178" text-anchor="middle" style="font-size:28px">$0</text></g>
+  <text class="m" x="447" y="206" text-anchor="middle">never below zero</text>
+  <path d="M522 124 L590 97" stroke="#30363d" fill="none"/><path d="M522 212 L590 226" stroke="#30363d" fill="none"/>
+  <rect x="590" y="74" width="242" height="46" rx="8" fill="#161b22" stroke="#3fb950"/>
+  <text x="606" y="102" fill="#3fb950" style="fill:#3fb950;font-weight:600">1 accepted</text>
+  <text class="m" x="816" y="102" text-anchor="end">+$100</text>
+  <text x="590" y="166" style="fill:#ff6b61;font-weight:600">19 rejected</text>
+  <text class="m" x="590" y="186">HTTP 422, nothing is charged</text>
+  <rect x="590" y="200" width="242" height="54" rx="8" fill="#161b22" stroke="#30363d"/>
+  <g><circle cx="96" cy="136" r="6.5" fill="none" stroke="#3d4652"/><circle cx="44" cy="104" r="6.5" fill="none" stroke="#3d4652"/><circle cx="70" cy="104" r="6.5" fill="none" stroke="#3d4652"/><circle cx="96" cy="104" r="6.5" fill="none" stroke="#3d4652"/><circle cx="122" cy="104" r="6.5" fill="none" stroke="#3d4652"/><circle cx="44" cy="136" r="6.5" fill="none" stroke="#3d4652"/><circle cx="70" cy="136" r="6.5" fill="none" stroke="#3d4652"/><circle cx="122" cy="136" r="6.5" fill="none" stroke="#3d4652"/><circle cx="44" cy="168" r="6.5" fill="none" stroke="#3d4652"/><circle cx="70" cy="168" r="6.5" fill="none" stroke="#3d4652"/><circle cx="96" cy="168" r="6.5" fill="none" stroke="#3d4652"/><circle cx="122" cy="168" r="6.5" fill="none" stroke="#3d4652"/><circle cx="44" cy="200" r="6.5" fill="none" stroke="#3d4652"/><circle cx="70" cy="200" r="6.5" fill="none" stroke="#3d4652"/><circle cx="96" cy="200" r="6.5" fill="none" stroke="#3d4652"/><circle cx="122" cy="200" r="6.5" fill="none" stroke="#3d4652"/><circle cx="44" cy="232" r="6.5" fill="none" stroke="#3d4652"/><circle cx="70" cy="232" r="6.5" fill="none" stroke="#3d4652"/><circle cx="96" cy="232" r="6.5" fill="none" stroke="#3d4652"/><circle cx="122" cy="232" r="6.5" fill="none" stroke="#3d4652"/></g>
+  <g class="all"><circle class="d6" cx="706" cy="97" r="6.5" fill="#3fb950"/><circle class="d0" cx="604" cy="216" r="6.5" fill="#ff6b61"/><circle class="d1" cx="625" cy="216" r="6.5" fill="#ff6b61"/><circle class="d2" cx="646" cy="216" r="6.5" fill="#ff6b61"/><circle class="d3" cx="667" cy="216" r="6.5" fill="#ff6b61"/><circle class="d4" cx="688" cy="216" r="6.5" fill="#ff6b61"/><circle class="d5" cx="709" cy="216" r="6.5" fill="#ff6b61"/><circle class="d7" cx="730" cy="216" r="6.5" fill="#ff6b61"/><circle class="d8" cx="751" cy="216" r="6.5" fill="#ff6b61"/><circle class="d9" cx="772" cy="216" r="6.5" fill="#ff6b61"/><circle class="d10" cx="793" cy="216" r="6.5" fill="#ff6b61"/><circle class="d11" cx="604" cy="237" r="6.5" fill="#ff6b61"/><circle class="d12" cx="625" cy="237" r="6.5" fill="#ff6b61"/><circle class="d13" cx="646" cy="237" r="6.5" fill="#ff6b61"/><circle class="d14" cx="667" cy="237" r="6.5" fill="#ff6b61"/><circle class="d15" cx="688" cy="237" r="6.5" fill="#ff6b61"/><circle class="d16" cx="709" cy="237" r="6.5" fill="#ff6b61"/><circle class="d17" cx="730" cy="237" r="6.5" fill="#ff6b61"/><circle class="d18" cx="751" cy="237" r="6.5" fill="#ff6b61"/><circle class="d19" cx="772" cy="237" r="6.5" fill="#ff6b61"/></g>
+</svg>

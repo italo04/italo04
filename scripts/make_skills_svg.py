@@ -24,25 +24,24 @@ LIGHT = "#e6edf3"
 # (nombre visible, archivo, ajuste). El ajuste es un color para logos de un solo trazo
 # (Simple Icons) o un par (viejo, nuevo) para aclarar tonos que se pierden en fondo oscuro.
 GROUPS = [
-    ("Data & BI", [
-        ("Power BI", "powerbi", "#F2C811"), ("Excel", "microsoftexcel", "#33C481"),
-        ("PostgreSQL", "postgresql", None), ("MySQL", "mysql", ("#00618A", "#4DB3DB")),
-        ("SQLite", "sqlite", ("#003B57", "#7FC4E8")), ("Pandas", "pandas", ("#130754", LIGHT)),
-        ("NumPy", "numpy", None), ("P. Automate", "powerautomate", "#3B8BFF"),
+    ("Languages", [
+        ("Python", "python", None), ("Java", "java", None), ("JavaScript", "javascript", None),
+        ("Bash", "bash", "#4EAA25"), ("C++", "cplusplus", None),
     ]),
-    ("Code & ML", [
-        ("Python", "python", None), ("Java", "java", None), ("C++", "cplusplus", None),
-        ("Bash", "bash", "#4EAA25"), ("Jupyter", "jupyter", None),
-        ("scikit-learn", "scikitlearn", ("#010101", LIGHT)), ("PyTorch", "pytorch", None),
-    ]),
-    ("Backend & Web", [
+    ("Backend & web", [
         ("FastAPI", "fastapi", None), ("Spring Boot", "spring", None),
         ("SQLAlchemy", "sqlalchemy", "#F0533A"), ("Pytest", "pytest", None),
         ("React", "react", None), ("Nginx", "nginx", "#00B14F"),
     ]),
-    ("Cloud & DevOps", [
-        ("AWS", "aws", ("#252f3e", LIGHT)), ("Azure", "azure", None), ("Docker", "docker", None),
-        ("Terraform", "terraform", None), ("GH Actions", "githubactions", None),
+    ("Data & ML", [
+        ("PostgreSQL", "postgresql", None), ("MySQL", "mysql", ("#00618A", "#4DB3DB")),
+        ("SQLite", "sqlite", ("#003B57", "#7FC4E8")), ("Pandas", "pandas", ("#130754", LIGHT)),
+        ("NumPy", "numpy", None), ("scikit-learn", "scikitlearn", ("#010101", LIGHT)),
+        ("PyTorch", "pytorch", None), ("Power BI", "powerbi", "#F2C811"),
+    ]),
+    ("Cloud & CI", [
+        ("Docker", "docker", None), ("GH Actions", "githubactions", None),
+        ("Terraform", "terraform", None), ("AWS", "aws", ("#252f3e", LIGHT)), ("Azure", "azure", None),
         ("Ubuntu", "ubuntu", None), ("Git", "git", None),
     ]),
     ("Security", [

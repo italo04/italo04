@@ -19,22 +19,21 @@ LINE = 20.5
 
 # (clave, valor). Clave None = línea de continuación; clave "" = separador.
 ROWS: list[tuple[str | None, str]] = [
-    ("Study", "Computer Engineering @ PUCP · 9th term"),
-    ("Seeking", "Pre-professional internship · 30 h/week"),
-    ("Focus", "Data & BI · Backend · Cloud / DevSecOps"),
+    ("Study", "Computer Engineering @ PUCP, 9th term"),
+    ("Seeking", "Internship, 30 h/week, Lima or remote"),
+    ("Focus", "Backend, data and cloud"),
+    ("Backend", "Python, FastAPI, PostgreSQL, Spring Boot"),
+    ("Data", "SQL, Pandas, scikit-learn, PyTorch"),
+    ("Delivery", "Docker, GitHub Actions, Terraform"),
     ("Thesis", "Offline IoT payments on Azure"),
-    (None, "IoT Hub · Functions · Cosmos DB · MQTT/TLS"),
-    ("Stack", "Python · FastAPI · PostgreSQL · SQL · Docker"),
-    (None, "Power BI · PyTorch · React · GitHub Actions"),
-    ("Prev", "Lifeguard @ Kalahari Resorts (Work & Travel)"),
-    ("Langs", "Spanish (native) · English (C1)"),
+    ("Langs", "Spanish (native), English (C1)"),
     ("", ""),
-    ("Highlights", ""),
-    (None, "▸ DevSecOps CI: 7 security gates, 97% coverage"),
-    (None, "▸ Co-author, DINOv2 + LoRA poster @ WAIMLAp 2026"),
-    (None, "▸ Fintech API: 20 concurrent transfers, 0 imbalances"),
-    (None, "▸ PaqRap (team of 4): React map + Docker/AWS"),
-    ("Community", "IEEE PUCP · DSC PUCP · EQUIPU"),
+    ("Built", ""),
+    (None, "▸ Payments API that stops double spending"),
+    (None, "▸ CI pipeline with 7 gates, 97% coverage"),
+    (None, "▸ Road closures + deploy, PaqRap (team of 4)"),
+    ("Research", "LoRA poster at WAIMLAp 2026, co-author"),
+    ("Community", "IEEE PUCP, DSC PUCP"),
 ]
 BLOCKS = ["#1e1b4b", "#ff5f56", "#27c93f", "#ffbd2e", "#6366f1", "#a855f7", "#00f2fe", "#c9d1d9"]
 
