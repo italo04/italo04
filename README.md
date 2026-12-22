@@ -47,10 +47,10 @@ Every pull request and every push to `main` goes through seven checks, from leak
 
 <a href="https://github.com/italo04/paqrap-urban-logistics-platform"><img src="assets/projects/detour.svg" width="860" alt="Illustration: a delivery truck goes around a closed street and reaches the customer."></a>
 
-Team project of four people. I worked on the React map, street closures and vehicle breakdowns, support for several users at once, and the deployment with Docker, Nginx and AWS. My teammates wrote the route optimization algorithms (ant colony and tabu search).
+Team project of four people. I worked on the React map, street closures, the first version of vehicle breakdowns, support for several users at once, and the deployment with Docker, Nginx and AWS. My teammates wrote the route optimization algorithms (ant colony and tabu search).
 
 - **My share:** 40 of 155 commits.
-- **Still missing:** the repo's README describes an earlier version of the project.
+- **Still missing:** connecting the ant colony algorithm to the web app, which plans routes with tabu search today.
 - **Built with:** Java, Spring Boot, React, Docker, Nginx, AWS
 
 ### [Bank customer churn, and a score too good to be true](https://github.com/italo04/plataforma-churn-segmentacion-financiera)
